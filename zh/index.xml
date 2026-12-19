@@ -9,7 +9,7 @@
       <url>https://images.unsplash.com/photo-1510843572979-e4b9e790fdd7?auto=format&amp;fit=crop&amp;w=720&amp;q=80</url>
       <link>https://images.unsplash.com/photo-1510843572979-e4b9e790fdd7?auto=format&amp;fit=crop&amp;w=720&amp;q=80</link>
     </image>
-    <generator>Hugo -- 0.170.0</generator>
+    <generator>Hugo -- 0.172.4</generator>
     <language>zh</language>
     <lastBuildDate>Mon, 09 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://lexcao.io/zh/index.xml" rel="self" type="application/rss+xml" />
@@ -809,7 +809,7 @@ fun UserVO.toUserEntity(
       <link>https://lexcao.io/zh/posts/choose-english-name/</link>
       <pubDate>Sun, 10 Nov 2019 00:00:00 +0000</pubDate>
       <guid>https://lexcao.io/zh/posts/choose-english-name/</guid>
-      <description>怎么起英文名？用 5 个步骤筛选适合自己的英文名，看看出生那年常见名字，并试用同年名（Name Vintage）。</description>
+      <description>给自己起英文名不用追求创意：从出生那年最流行的 100 个名字里，挑读音和本名相近的。5 步走完，附 SSA 1880–2025 数据工具，可听发音、留候选。</description>
     </item>
     <item>
       <title>Jekyll / Hugo / Hexo 比较</title>
