@@ -3,7 +3,7 @@ title: "怎么起英文名：给自己选英文名的 5 个步骤"
 date: 2019-11-10
 lastmod: 2026-11-05
 seoTitle: "怎么给自己起英文名：5 个步骤，按出生年份挑 | 同年名"
-description: "给自己起英文名不用追求创意：从出生那年最流行的 100 个名字里，挑读音和本名相近的。5 步走完，附 SSA 1880–2025 数据工具，可听发音、留候选。"
+description: "怎么给自己起英文名？按 5 个步骤，从出生那年最流行的 100 个名字里挑读音和本名相近的，读出来试一试再定。附 SSA 1880–2025 数据工具，可听发音、留候选。"
 ---
 
 > 想直接看看你出生那年最常见的英文名？打开 [**同年名 / Name Vintage**](https://lexcao.io/English-name-picker/)：美国社保局 SSA 1880–2025 数据，可听发音、做候选名单；也可先浏览 [女生英文名](https://lexcao.io/English-name-picker/names/girls/)、[男生英文名](https://lexcao.io/English-name-picker/names/boys/) 或 [按年份](https://lexcao.io/English-name-picker/names/year/2000/)、[按字母](https://lexcao.io/English-name-picker/names/letter/a/) 的榜单页。

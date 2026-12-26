@@ -1,8 +1,9 @@
 ---
 title: "How to Choose an English Name for Yourself (Step-by-Step)"
+seoTitle: "How to Choose an English Name: 5 Steps, with Birth-Year Name Lists"
 date: 2019-11-07
 lastmod: 2026-11-05
-description: "Wondering how to choose an English name for myself? Follow five steps, browse birth-year SSA lists, and try Name Vintage (同年名)."
+description: "How to choose an English name for yourself in 5 steps: start from your own name, pick from the SSA names popular in your birth year, say it aloud, then test it before you decide."
 tags: [Tutorial, English]
 ---
 
