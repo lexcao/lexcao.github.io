@@ -809,7 +809,7 @@ fun UserVO.toUserEntity(
       <link>https://lexcao.io/zh/posts/choose-english-name/</link>
       <pubDate>Sun, 10 Nov 2019 00:00:00 +0000</pubDate>
       <guid>https://lexcao.io/zh/posts/choose-english-name/</guid>
-      <description>给自己起英文名不用追求创意：从出生那年最流行的 100 个名字里，挑读音和本名相近的。5 步走完，附 SSA 1880–2025 数据工具，可听发音、留候选。</description>
+      <description>怎么给自己起英文名？按 5 个步骤，从出生那年最流行的 100 个名字里挑读音和本名相近的，读出来试一试再定。附 SSA 1880–2025 数据工具，可听发音、留候选。</description>
     </item>
     <item>
       <title>Jekyll / Hugo / Hexo 比较</title>
